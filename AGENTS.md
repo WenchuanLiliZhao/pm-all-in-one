@@ -25,6 +25,8 @@ A local Jira replacement for small teams whose work state lives on disk: project
 | [[extension/AGENTS\|extension/]] | Cursor host; Open VSX id `wenchuanlilizhao.pm-all-in-one` |
 | [[app/src/components/markdown-editor/AGENTS\|app/src/components/markdown-editor/]] | App-local Markdown edit/preview module |
 
+The editor prototype has moved out of this repo to `/Users/wenchuanzhao/Desktop/my-projects/submodules/phereclus/phereclus-editor`. The plan for it remains [[plan\|plan.md]].
+
 Do not open the product repo root as a PM workspace. The live dogfood library remains outside this repo (`new-world`).
 
 Dogfood PM library (outside repo): `/Users/wenchuanzhao/Documents/GitHub/new-world`. Durable product orientation lives there as wiki: nodes disk pattern `@wiki-WZ_eBxLpaAG_HYKecNZeW`; Electron vs server `@wiki-X-Z3_3kcrIQ--pNVQhzcw`.
